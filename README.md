@@ -18,6 +18,7 @@ This training covers:
 - `slides.md` - Source slides in Slidev format (~30 focused slides)
 - `slides.pdf` - Exported PDF for distribution
 - 📥 [**Download the latest PDF**](https://github.com/kousen/junie-training/releases/latest/download/slides.pdf) - always the newest CI build (rolling `slides-latest` release)
+- 🌐 [**Read the slides in the browser**](https://kousen.github.io/junie-training/) - deployed to GitHub Pages on every slide change by [`deploy-slides-pages.yml`](.github/workflows/deploy-slides-pages.yml)
 
 ### Labs
 - **Lab A (Java)**: Spring Boot REST API with JUnit/AssertJ testing
