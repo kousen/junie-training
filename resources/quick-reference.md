@@ -4,8 +4,8 @@
 
 ### IDE Installation
 1. **IDE**: IntelliJ IDEA / PyCharm / WebStorm / GoLand / PhpStorm / RustRover / RubyMine
-2. **Access**: AI Chat panel → Agent dropdown → Select **Junie** (or `Ctrl/Cmd+Alt+J`)
-3. **License**: JetBrains AI subscription (AI Credits model) or BYOK
+2. **Access**: Air → **New Session → Junie**. Air is bundled in 2026.3; on 2026.2, install **Air in IDEs** from Marketplace.
+3. **Authorization**: Junie Lite with a JetBrains Account while available, JetBrains AI credits, or a supported provider key. See the [setup guide](setup-guide.md).
 
 ### CLI Installation
 ```bash
@@ -89,7 +89,7 @@ junie --model sonnet
 junie --help
 ```
 
-### Slash Commands
+### CLI Slash Commands
 | Command | Use |
 |---------|-----|
 | `/plan <task>` | Create a plan before implementation |
@@ -184,7 +184,7 @@ Useful examples in this repo:
 
 | Action | Windows/Linux | Mac |
 |--------|--------------|-----|
-| Open Junie | `Ctrl+Alt+J` | `Cmd+Alt+J` |
+| Open Air global prompt | Press `Ctrl` twice | Press `Ctrl` twice |
 | Execute | `Ctrl+Enter` | `Cmd+Enter` |
 | Cancel | `Esc` | `Esc` |
 | Undo | `Ctrl+Z` | `Cmd+Z` |

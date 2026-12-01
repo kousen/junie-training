@@ -10,7 +10,7 @@
 - Generate comprehensive test suites with JUnit + AssertJ
 
 ## Prerequisites
-- IntelliJ IDEA with Junie installed (or Junie CLI)
+- IntelliJ IDEA with Junie in Air (or Junie CLI)
 - Java 21+ installed
 - Gradle or Maven configured
 
@@ -18,7 +18,7 @@
 
 1. Open the `labA-java-rest` project in IntelliJ IDEA
 2. Verify the project builds: `./gradlew build`
-3. Open Junie: **AI Chat panel → Agent dropdown → Junie** (or `Ctrl/Cmd+Alt+J`)
+3. Open Junie: **Air → New Session → Junie** (local session in this lab project)
 4. Select your preferred model
 
 > **Alternative — Junie CLI:** Run `junie` in the project directory. Use `Shift+Tab` or `/plan` to start with Plan mode.
@@ -58,16 +58,13 @@ creating `.junie/AGENTS.md`, then create the guidelines and re-run. Compare the 
 outputs for consistency of structure, naming, DTO style, and test conventions. The full
 step-by-step version of this comparison lives in Extended Practice below.
 
-### Optional: run the same task in Air (3 minutes, instructor-led)
+### Optional: compare with the CLI (3 minutes, instructor-led)
 
-JetBrains Air hosts coding agents, Junie included, in one panel. Open this lab folder in Air,
-choose Junie, and give it the next task from Extended Practice (the service layer is a good
-one). Nothing about the project changes: Air's Junie reads the same `.junie/AGENTS.md` and
-project skills because they live in the repo. If another agent such as Claude Code or Codex
-is connected, hand it the same task and compare. Keep this as a demo; Air sessions can run
-long, and the cloud tier (Air Teams) is not needed and may be waitlisted.
+Air is the main IDE walkthrough. For a comparison, run `junie` in the same lab
+directory and ask the same read-only question. Both sessions see the project's
+`.junie/AGENTS.md` and project Skills; verify authorization separately. No cloud
+workspace or second IDE is needed.
 
----
 
 ## Extended Practice (Take-Home / If Time Allows)
 

@@ -188,7 +188,7 @@
 ### Reporting Issues
 When reporting problems, include:
 - IDE version and OS
-- Junie plugin version
+- Air in IDEs and Junie CLI versions (whichever surface you used)
 - Model being used
 - Steps to reproduce
 - Error messages/logs

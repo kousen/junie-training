@@ -11,7 +11,7 @@
 - Experience Junie's capabilities in PyCharm
 
 ## Prerequisites
-- PyCharm with Junie installed (or Junie CLI)
+- PyCharm with Junie in Air (or Junie CLI)
 - Python 3.8+ installed
 - pytest installed (`pip install pytest pytest-cov`)
 
@@ -24,7 +24,7 @@ python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
-3. Open Junie: **AI Chat panel → Agent dropdown → Junie** (or `Ctrl/Cmd+Alt+J`)
+3. Open Junie: **Air → New Session → Junie** (local session in this lab project)
 4. Verify pytest works: `pytest`
 
 > **Alternative — Junie CLI:** Run `junie` in the project directory.

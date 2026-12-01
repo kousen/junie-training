@@ -11,7 +11,7 @@
 - Experience Junie in WebStorm
 
 ## Prerequisites
-- WebStorm with Junie installed (or Junie CLI)
+- WebStorm with Junie in Air (or Junie CLI)
 - Node.js 18+ installed
 - npm or yarn configured
 - Basic React and TypeScript knowledge
@@ -26,7 +26,7 @@ npm install
 yarn install
 ```
 3. Verify the development server works: `npm run dev`
-4. Open Junie: **AI Chat panel → Agent dropdown → Junie** (or `Ctrl/Cmd+Alt+J`)
+4. Open Junie: **Air → New Session → Junie** (local session in this lab project)
 5. Run initial tests: `npm test`
 
 > **Alternative — Junie CLI:** Run `junie` in the project directory.

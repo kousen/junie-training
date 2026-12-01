@@ -24,7 +24,7 @@ This is the **interactive, exploratory** counterpart to [Mini-Lab F](../labs/lab
 
 ## Part 1: Configure Playwright MCP (Optional, 3 minutes)
 
-In Junie Settings → MCP (or `/mcp` in the CLI), add:
+In Air, open **Settings → AI → Air → MCP Servers → Edit MCPs** (or use `/mcp` in the Junie CLI). Add the following entry, then reload the server list in Air, enable it and start a new local session:
 
 ```json
 {

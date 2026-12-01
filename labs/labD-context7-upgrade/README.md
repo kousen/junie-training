@@ -10,36 +10,22 @@
 - Handle breaking changes systematically
 
 ## Prerequisites
-- Any JetBrains IDE with Junie installed (or Junie CLI)
+- Junie in Air in a supported JetBrains IDE (or Junie CLI)
 - Node.js project with outdated dependencies
-- MCP configured in Junie settings or with Junie CLI `/mcp`
+- MCP configured in Air settings or with Junie CLI `/mcp`
 
 ## Part 1: MCP Setup (5 minutes)
 
 ### Task 1: Configure context7 MCP
 
-**IDE path:**
-1. Open Junie Settings: Settings → Junie → MCP
-2. Edit `mcp.json`
-3. Add context7 configuration:
+**Air path:** Follow the [Air MCP setup](../../resources/setup-guide.md#in-air-in-ides). Add only the `context7` entry in **Settings → AI → Air → MCP Servers → Edit MCPs**. Reload the list, verify it is enabled, and start a new local Junie session.
 
-> **CLI path:** Run `junie` in the project directory and use `/mcp` to configure context7. Project MCP config belongs in `.junie/mcp/mcp.json`; user config belongs in `~/.junie/mcp/mcp.json`.
+**CLI path:** Run `junie` in the project directory and use `/mcp` to configure
+`context7` with the same command and arguments. Project MCP config belongs in
+`.junie/mcp/mcp.json`; user config belongs in `~/.junie/mcp/mcp.json`.
 
-```json
-{
-  "mcpServers": {
-    "context7": {
-      "command": "npx",
-      "args": ["-y", "@upstash/context7-mcp"]
-    }
-  }
-}
-```
-
-**Note:** API key is optional. For higher rate limits, add `"--api-key", "YOUR_API_KEY"` to the args array.
-
-4. Save and restart Junie
-5. Verify in Junie panel that context7 shows as connected
+A Context7 API key is optional. If you need one for higher rate limits, configure
+it locally and keep it out of version control.
 
 ### Task 2: Test context7 Connection
 

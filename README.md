@@ -42,12 +42,12 @@ This training covers:
 
 ### For Instructors
 - Node.js 18+ (for Slidev)
-- JetBrains IDE with Junie via the AI Chat agent dropdown, and preferably Junie CLI
-- JetBrains AI subscription, Junie API key, or BYOK provider key
+- JetBrains IDE with **Junie in Air**; Junie CLI is recommended for terminal walkthroughs
+- An authorization option for Junie (see the [setup guide](resources/setup-guide.md)).
 
 ### For Participants
-- JetBrains IDE (IntelliJ IDEA, PyCharm, WebStorm, GoLand, PhpStorm, RustRover, or RubyMine)
-- JetBrains AI subscription (AI Credits: 1 Credit = $1 USD), Junie API key, or BYOK with your own API keys
+- Supported JetBrains IDE with **Air in IDEs**: bundled in **2026.3**, installed from Marketplace in **2026.2**. Do not install the retired standalone Junie plugin.
+- JetBrains Account for Junie Lite while available, JetBrains AI credits, or a supported provider key. Open **New Session → Junie** in Air and follow the [setup guide](resources/setup-guide.md).
 - Development environment (Java 21+, Python 3.8+, or Node.js 18+)
 
 **Note on Pricing (AI Credits):**

@@ -4,7 +4,7 @@
 Model Context Protocol allows Junie to connect to external tools and services, extending its capabilities beyond the IDE.
 
 **Setup paths:**
-- **IDE**: Settings → Junie → MCP → Edit `mcp.json`
+- **IDE**: Settings → AI → Air → MCP Servers → Edit MCPs; enable the server and start a new Junie session
 - **CLI**: Run `junie` and use `/mcp`
 - **Project config**: `.junie/mcp/mcp.json`
 - **User config**: `~/.junie/mcp/mcp.json`
@@ -98,7 +98,7 @@ Web scraping and search capabilities.
 ## Configuration Steps
 
 ### 1. Open MCP Settings
-- IDE: Settings/Preferences → Junie → MCP
+- IDE: Settings → AI → Air → MCP Servers
 - CLI: run `/mcp`
 
 ### 2. Edit mcp.json
@@ -106,7 +106,7 @@ Add your desired MCP servers to the configuration file.
 
 ### 3. Test Connection
 - Restart Junie
-- Check connection status in Junie panel
+- Check that the server is enabled in Air and open a new local Junie session
 - Test with a simple command
 
 ## Multiple MCP Servers

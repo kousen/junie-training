@@ -11,7 +11,7 @@
 
 ## Prerequisites
 
-- Junie CLI or a JetBrains IDE with Junie.
+- Junie in Air in a supported JetBrains IDE, or Junie CLI.
 - Node.js 18+.
 - The `demo-playwright` folder from this repository.
 - Optional: Playwright browsers installed with `npx playwright install`.
@@ -99,13 +99,12 @@ Discuss how review differs from implementation:
 - It focuses on the diff.
 - It can use project guidelines and relevant Skills.
 
-## Part 5: Optional — Invoke the Skill from Air (2 minutes, instructor-led)
+## Part 5: Optional — Check the Skill in a Fresh Session (2 minutes, instructor-led)
 
-Open this repository in JetBrains Air, pick Junie, and send the Part 3 prompt again. The
-`playwright-e2e` Skill is picked up because it lives in the project's `.junie/skills/`, not
-in anyone's home directory. That is the point of project-scoped skills: they travel with the
-repo into whichever cockpit runs the agent. Skills in `~/.junie/skills` would not be visible
-here, since Air's bundled Junie keeps its own home.
+Start a fresh local Junie session in Air with this repository open, then send the
+Part 3 prompt again. The `playwright-e2e` Skill lives in the project's
+`.junie/skills/`, so it can be discovered without copying settings from an earlier
+session. For a CLI comparison, run `junie` at the same project root.
 
 ## Reflection Questions
 

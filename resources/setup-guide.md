@@ -16,36 +16,26 @@ You need **one or more** of the following IDEs. Use the latest stable version yo
 
 **Install/Update:** [jetbrains.com/ides](https://www.jetbrains.com/ides/)
 
-### Enable Junie in the IDE
+### Open Junie in Air
 
-1. Open your JetBrains IDE
-2. Open **AI Chat** panel (View > Tool Windows > AI Chat, or `Ctrl+Alt+J` / `Cmd+Alt+J`)
-3. Click the **Agent dropdown** at the top of the chat panel
-4. Select **Junie**
-5. If Junie is not listed, go to **Settings > Plugins**, search for "Junie", and install it
+1. In IDE **2026.3**, Air is bundled. In **2026.2**, install **Air in IDEs** from **Settings → Plugins → Marketplace**, then restart if prompted. If you are on an older IDE, update before the workshop.
+2. Open a lab project. In the main toolbar, use **New Session** (open the adjacent agent menu if needed) and select **Junie**. You can also press **Ctrl twice** to open the global prompt.
+3. Start a local session in the lab project. Choose a supported authorization option when prompted.
+4. Ask a read-only question about the project before starting Lab A. Check that Junie answers before giving it a task that changes files.
 
-### JetBrains AI Subscription
+The standalone Junie plugin is already off on 2026.3 and stops working on 2026.2 on **December 3, 2026**. Your JetBrains Account, AI plan, and project `.junie/` files carry over. See the [Junie FAQ](https://junie.jetbrains.com/#faq) and [Air quickstart](https://www.jetbrains.com/help/air/air-in-ides-quickstart.html).
 
-Junie requires a JetBrains AI subscription, a Junie API key, **or** your own API keys (BYOK).
+### Authorize the IDE session
 
-| Tier | Cost | AI Credits / 30 days |
-|------|------|---------------------|
-| **AI Free** | Free | 3 credits |
-| **AI Pro** | $10/month | 10 credits |
-| **AI Ultimate** | $30/month | 35 credits |
-| **BYOK** | Your provider costs | Your provider quota |
-
-1 AI Credit = $1 USD of LLM usage.
-
-**Sign up or manage:** [jetbrains.com/ai](https://www.jetbrains.com/ai/)
-
-**BYOK setup:** Settings > Tools > AI Assistant > AI Providers. Add your OpenAI, Anthropic, Google, xAI, OpenRouter, GitHub Copilot, or local runtime configuration where supported.
+- **Junie Lite:** Sign in with a JetBrains Account and select **Junie Lite Only** if offered. JetBrains' free Lite offer runs through December 31, 2026, subject to usage limits. Check [current availability and limits](https://junie.jetbrains.com/docs/junie-lite.html).
+- **JetBrains AI:** Choose the JetBrains Account/workspace with the credits you intend to use.
+- **BYOK:** Configure a [supported provider in Air](https://www.jetbrains.com/help/air/air-in-ides-authorization.html). Usage goes to your provider's bill. No one needs to share a key in lab chat or commit one to the repository.
 
 ### Verify IDE Setup
 
-- [ ] JetBrains IDE opens and runs
-- [ ] Junie appears in the AI Chat agent dropdown
-- [ ] You can send a message like "Hello, what can you do?" and get a response
+- [ ] Air opens in the IDE, and **New Session** can start Junie for the lab project.
+- [ ] The session is local, and you have selected the intended authorization.
+- [ ] A read-only question receives a response.
 
 ---
 
@@ -130,26 +120,23 @@ Participants do **not** need to install these tools for the Junie workshop.
 
 MCP (Model Context Protocol) tools extend Junie with external capabilities. We'll configure these together during the workshop, but you can set them up ahead of time.
 
-### In the IDE
+### In Air in IDEs
 
-1. Go to **Settings > Junie > MCP**
-2. Click **Edit mcp.json**
-3. Add the following configuration:
+1. Open **Settings → AI → Air → MCP Servers → Edit MCPs**.
+2. Add the following entries under `mcpServers` in the opened `mcp.json` (merge them with any entries you already use). Lab D only needs `context7`. Include `playwright` only for the optional MCP comparison.
 
 ```json
 {
   "mcpServers": {
-    "context7": {
-      "command": "npx",
-      "args": ["-y", "@upstash/context7-mcp"]
-    },
-    "playwright": {
-      "command": "npx",
-      "args": ["-y", "@playwright/mcp"]
-    }
+    "context7": { "command": "npx", "args": ["-y", "@upstash/context7-mcp"] },
+    "playwright": { "command": "npx", "args": ["-y", "@playwright/mcp"] }
   }
 }
 ```
+
+3. Save, reload **Your servers** on the settings page, and make sure the servers you need are enabled. Click **OK** and start a **new local Junie session**.
+
+See [Configure MCP servers in Air](https://www.jetbrains.com/help/air/air-in-ides-extend-agent-capabilities.html). Mini-Lab F uses the local Playwright CLI and does not require the Playwright MCP server.
 
 ### Prerequisites for MCP
 
@@ -245,31 +232,11 @@ state so you can reset quickly if a live edit goes sideways.
 
 ## 8. Air in the Walkthroughs (Instructor)
 
-JetBrains Air is the multi-agent cockpit; Junie is one of the agents it hosts, next to Claude
-Code, Codex, Copilot, and any ACP agent. The deck argues fit and never mentions Air. Show it
-only in walkthroughs you drive, as the same Junie in a different window.
-
-Two insertion points that earn their time:
-
-1. **After the first Junie run in Lab A.** Open the same lab folder in Air, pick Junie, and
-   give it the next task. Same `.junie/AGENTS.md`, same project skills, because they live in
-   the repo. If Claude Code or Codex is also connected, switch agents on the same task: that
-   is the live demo for the "Why Junie at All?" slide.
-2. **After the Playwright skill exists (Lab F).** Invoke `playwright-e2e` from inside Air to
-   show a project-scoped skill travelling with the repo.
-
-Caveats:
-
-- **Time.** Air sessions can run long. Keep it a demo, not a follow-along exercise.
-- **Separate homes.** Air's bundled agents read the project's `.junie/` folder, but not your
-  user-level `~/.junie/skills` or MCP configs. Anything you want visible in both must be in
-  the repo; the labs already are.
-- **Stay off the cloud tier.** Air Teams (cloud runs, automations) is behind a waitlist and
-  needs a JetBrains AI subscription. Do not click toward it on stage; stay in the plugin or
-  the desktop app.
-- **Free tier.** Junie Lite inside Air is free for a limited time with a JetBrains Account.
-
-Docs: https://www.jetbrains.com/help/air-ides/air-quickstart-guide.html
+Use Air for the IDE steps in the labs. Open the lab inside the IDE before creating the Junie
+session and keep it local. An optional comparison is to start Junie CLI at the same project
+root, then run a read-only task or invoke the Lab F Skill. Both can read the project
+`.junie/` files. Check each surface's authorization and MCP configuration independently;
+do not assume that settings or sessions transfer between Air and the CLI.
 
 ---
 
@@ -278,11 +245,11 @@ Docs: https://www.jetbrains.com/help/air-ides/air-quickstart-guide.html
 | Item | Required? | Status |
 |------|-----------|--------|
 | Current JetBrains IDE | Yes | [ ] |
-| Junie enabled in AI Chat | Yes | [ ] |
-| JetBrains AI subscription or BYOK | Yes | [ ] |
+| Junie starts a local session in Air | Yes | [ ] |
+| Junie Lite, JetBrains AI credits, or supported provider authorization in Air | Yes | [ ] |
 | Junie CLI | Recommended | [ ] |
 | Cursor/Codex/Claude/Antigravity | Instructor comparison only | [ ] |
-| JetBrains Air in IDEs plugin | Instructor demo only | [ ] |
+| Air in IDEs | Bundled on 2026.3; Marketplace on 2026.2 | [ ] |
 | Node.js 18+ (for MCP) | For Labs D/Demo | [ ] |
 | Playwright browsers | For Mini-Lab F | [ ] |
 | Java 21+ | For Lab A | [ ] |
@@ -295,7 +262,7 @@ Docs: https://www.jetbrains.com/help/air-ides/air-quickstart-guide.html
 
 | Problem | Solution |
 |---------|----------|
-| Junie not in agent dropdown | Update the IDE, install Junie from Settings > Plugins, or use the standalone Junie tool window |
+| Junie not available in Air | Verify you are in Air, install or enable **Air in IDEs** on 2026.2, or update the IDE. Do not install the retired Junie plugin. |
 | "No AI subscription" error | Check JetBrains account at [account.jetbrains.com](https://account.jetbrains.com) |
 | CLI `command not found` | Restart your terminal, or check `~/.local/bin` is in your PATH |
 | MCP tools not loading | Verify Node.js 18+ with `node --version`, check mcp.json syntax |

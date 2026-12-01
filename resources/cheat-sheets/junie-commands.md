@@ -3,9 +3,8 @@
 ## Opening Junie
 
 ### IDE
-- **AI Chat panel → Agent dropdown → Junie**
-- **Or**: View → Tool Windows → Junie (standalone Junie tool window)
-- **Keyboard**: `Ctrl+Alt+J` (Windows/Linux) or `Cmd+Alt+J` (Mac)
+- In **Air**, open **New Session → Junie**. Press **Ctrl twice** for the global prompt.
+- Air comes bundled in IDE 2026.3; on 2026.2, install **Air in IDEs** from Marketplace.
 
 ### CLI
 - **Terminal**: Run `junie` in any project directory
@@ -119,7 +118,7 @@ Use when you want to:
 
 | Action | Windows/Linux | Mac |
 |--------|--------------|-----|
-| Open Junie | `Ctrl+Alt+J` | `Cmd+Alt+J` |
+| Open Air global prompt | Press `Ctrl` twice | Press `Ctrl` twice |
 | Execute | `Ctrl+Enter` | `Cmd+Enter` |
 | Cancel | `Esc` | `Esc` |
 | Undo | `Ctrl+Z` | `Cmd+Z` |

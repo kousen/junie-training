@@ -63,7 +63,8 @@ background: 'linear-gradient(135deg, #065f46, #047857)'
 
 ✅ **JetBrains IDE** (IntelliJ IDEA, PyCharm, WebStorm, GoLand, PhpStorm, RustRover, RubyMine)
 
-✅ **JetBrains AI** subscription, Junie API key, or BYOK provider key
+✅ **Air in IDEs**: bundled in 2026.3; install from Marketplace on 2026.2<br/>
+✅ **Junie access**: Junie Lite, JetBrains AI credits, or supported BYOK
 
 ✅ **Development Environment** (Java 21+ / Python 3.8+ / Node 18+)
 
@@ -89,8 +90,8 @@ background: 'linear-gradient(135deg, #1e40af, #1e3a8a)'
 
 ### <span style="color: #60a5fa;">JetBrains IDE</span>
 <span style="color: #dbeafe;">
-1. AI Chat → Agent dropdown → **Junie**<br/>
-2. Separate Junie tool window remains available<br/>
+1. Air → New Session → **Junie**<br/>
+2. Use a local session in your lab project<br/>
 3. Best for indexes, refactorings, debugger, inspections
 </span>
 
@@ -286,7 +287,7 @@ graph TD
     A --> D[CI/CD]
     A --> E[Remote Browser UI]
 
-    B --> B1[AI Chat agent picker]
+    B --> B1[Junie in Air]
     B --> B2[Debugger and inspections]
     B --> B3[Refactorings and indexes]
 
@@ -1127,7 +1128,7 @@ background: 'linear-gradient(135deg, #0f172a, #1e3a5f)'
 </div>
 
 <div style="text-align: center; margin-top: 1em; color: #94a3b8; font-size: 0.9em;">
-Cursor and other ACP agents can also run inside JetBrains AI Chat. That is the agent, not the Cursor editor, so this is about workflow fit.
+Air can also host other compatible ACP agents. Compare the workflow, not just the agent name.
 </div>
 
 ---
@@ -1321,7 +1322,7 @@ background: 'linear-gradient(135deg, #1e40af, #1e3a8a)'
 
 ### <span style="color: #93c5fd;">IDE Shortcuts</span>
 <span style="color: #dbeafe;">
-• `Ctrl+Alt+J` - Open Junie<br/>
+• Press `Ctrl` twice - open Air’s global prompt<br/>
 • `Ctrl+Enter` - Execute<br/>
 • `Esc` - Cancel operation
 </span>
